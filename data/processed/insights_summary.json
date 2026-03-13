@@ -1,281 +1,543 @@
 {
   "overview": {
-    "total_ads": 583,
+    "total_ads": 586,
     "brands_tracked": 21,
     "categories_tracked": 3,
-    "avg_ad_age_days": 72.5,
-    "top_format": "carousel",
+    "avg_ad_age_days": 83.2,
+    "top_format": "video",
     "top_theme": "parenting pain point",
-    "opportunity_meter": 0.0
+    "opportunity_meter": 14.3,
+    "executive_read": "The market is active but increasingly compressed into familiar story shapes. Video is still the dominant container, 'parenting pain point' is becoming the easiest repeatable script, and BabyOrgano is currently converting consistency into visible control. For Mosaic, the edge is unlikely to come from matching the category louder. It will come from sharper interpretation, cleaner proof logic, and faster occupation of message territory that still feels meaningfully under-owned. The current Opportunity Meter therefore sits at 14.3."
   },
   "creative_trends": [
-    "Carousel is carrying the category, accounting for 48.0% of known-format ads.",
-    "In Baby care, video leads with 49.2% share.",
-    "In Men's wellness, video leads with 44.9% share.",
-    "In Women's wellness, carousel leads with 55.3% share.",
-    "The market's favourite combo is 'other / unclassified' delivered through carousel creatives."
+    "Video is still the market's default container at 49.0% of known-format ads. That raises the value of script quality because format matching alone will not create separation.",
+    "In Baby care, video carries 54.6% share of visible volume. That tells the team where the category feels comfortable, not necessarily where the next edge sits.",
+    "In Men's wellness, video carries 42.9% share of visible volume. That tells the team where the category feels comfortable, not necessarily where the next edge sits.",
+    "In Women's wellness, carousel carries 53.5% share of visible volume. That tells the team where the category feels comfortable, not necessarily where the next edge sits.",
+    "The safest combination in-market right now is 'parenting pain point' delivered through video. That is useful because it shows exactly where imitation risk is highest."
   ],
   "longevity_signals": [
-    "43.4% of tracked ads have survived 30+ days; 25.0% have made it past 60 days.",
-    "Among 60+ day holdouts, video is the keeper format — useful if you care about survival, not novelty theatre.",
-    "The longest-running message cluster is 'other / unclassified', which suggests budget is sticking to that story."
+    "49.1% of tracked ads have survived 30+ days and 31.9% have survived 60+ days. That is a useful proxy for which creative systems teams still believe are worth funding.",
+    "Among 60+ day holdouts, video shows up most often. It should be treated as the safest place to study structure, not automatically the best place to copy.",
+    "The longest-funded message cluster is 'other / unclassified'. Media is continuing to support it, which usually means the story still does a job even if the execution is getting familiar.",
+    "Power Gummies has the oldest average live ads at 891.0 days. That makes them a pacing benchmark worth reverse-engineering."
   ],
   "format_shifts": [
-    "Format mix is fairly stable. The category may be tweaking scripts more than changing containers."
+    "Format mix is relatively stable right now, which means the bigger gains will likely come from better writing rather than a new container."
   ],
   "message_saturation": [
-    "'parenting pain point' is overcrowded, showing up in 16.7% of theme mentions. Parents are being sold reassurance more than education — still an open lane.",
-    "'discount / offer' is overcrowded, showing up in 10.3% of theme mentions. The category is leaning on price like it forgot how persuasion works."
+    "'parenting pain point' is large enough to shape buyer memory at 13.0% of theme mentions. The category often validates the stress before it explains the cause.",
+    "'discount / offer' is large enough to shape buyer memory at 9.2% of theme mentions. Price is being used as a substitute for persuasion more often than it should be.",
+    "'natural / ayurvedic' is large enough to shape buyer memory at 7.7% of theme mentions. Heritage helps, but heritage alone no longer creates preference.",
+    "'hormonal health' is large enough to shape buyer memory at 6.4% of theme mentions. The phrase is familiar enough now that explanation matters more than repetition."
   ],
   "strategic_insights": [
-    "Power Gummies is currently the category bully with a War Score of 67.0. Audit it before your next brief acts surprised.",
-    "Slurrp Farm is leaning hardest on one message pillar, which is great for recall and dangerous for boredom."
+    "The men's wellness field is drifting toward familiar supplement language. 'protein / nutrition' now carries ~22% share of visible theme volume, which means too much of the market is trying to sound nutritionally credible rather than diagnostically useful.",
+    "For Man Matters, the advantage is not louder wellness language. It is diagnosis credibility. Hair-loss buyers are not looking for inspiration first; they are looking for a believable reason to trust the interpretation of the problem.",
+    "Build a video for Instagram that behaves like a diagnosis moment rather than a transformation pitch. Open with a precise hair-fall tension, explain the mechanism cleanly, and introduce Stage 2 Hair Regrowth Kit as the routine that follows once the cause is understood.",
+    "Women's wellness ads are increasingly compressing multiple symptoms into the shorthand of 'hormonal health'. The phrase is familiar enough to travel quickly, but not specific enough to do much interpretive work.",
+    "For Be Bodywise, the win is not to repeat hormonal language more loudly. It is to help the buyer understand why the symptom cluster belongs together. The brand that organises complexity earns authority.",
+    "Build a proof-led static image for Instagram that maps symptoms into one internal pattern before introducing PCOS Balance Capsule. The creative should feel like it is simplifying a confusing story, not decorating it.",
+    "Baby-care creative is leaning hard on reassurance. 'parenting pain point' now carries ~41% share of visible theme volume, which means the category is getting very good at recognising the parent's stress and less good at helping them understand what to do next.",
+    "For Little Joys, the value-adding role is not to comfort harder. It is to explain better. A calm educational voice can earn trust precisely because the category is so full of emotional shorthand.",
+    "Build an educational carousel for Facebook that reframes picky eating or everyday nutrition gaps in plain language, then position Multivitamin Gummies 2+ (30 Days Pack) as the practical routine support. The creative should make the parent feel clearer, not more judged."
+  ],
+  "segment_insights": [
+    {
+      "category": "Baby care",
+      "brand": "Little Joys",
+      "product": "Multivitamin Gummies 2+ (30 Days Pack)",
+      "platform": "Facebook",
+      "market_read": "The category is full of caring language, but much of it stops at validation. 'parenting pain point' is winning attention because it is easy to recognise, yet that same familiarity is making ads interchangeable.",
+      "opportunity": "Little Joys should make picky eating and day-to-day nutrition feel easier to understand, not more guilt-inducing. For Multivitamin Gummies 2+ (30 Days Pack), an explanation-first route is more defensible than reassurance alone.",
+      "next_move": "Ship one 5-card Facebook carousel for Multivitamin Gummies 2+ (30 Days Pack) built around the theme 'education before reassurance'. Card 1 should break the mealtime-pressure myth, card 2 should explain the everyday nutrition gap in parent language, card 3 should show how the product fits the daily routine, card 4 should add one proof cue, and card 5 should close with a calm CTA. Then cut two variants from the same body: one myth-breaker opener and one routine-proof opener.",
+      "why_now": "As 'discount / offer' builds further pressure, the category has even less narrative room left. That is exactly when a calmer, more legible brand voice becomes more useful.",
+      "gap_theme": "education-first routine",
+      "top_theme": "parenting pain point",
+      "best_format": "carousel",
+      "best_days": 81.0,
+      "category_pattern": "Baby-care creative is leaning hard on reassurance. 'parenting pain point' now carries ~41% share of visible theme volume, which means the category is getting very good at recognising the parent's stress and less good at helping them understand what to do next.",
+      "why_it_happens": "BabyOrgano is visible enough to shape category behaviour, and reassurance is the easiest script to scale across baby-care problems. That creates emotional readability, but it also makes a lot of ads blur together.",
+      "strategic_implication": "For Little Joys, the value-adding role is not to comfort harder. It is to explain better. A calm educational voice can earn trust precisely because the category is so full of emotional shorthand.",
+      "creative_direction": "Build an educational carousel for Facebook that reframes picky eating or everyday nutrition gaps in plain language, then position Multivitamin Gummies 2+ (30 Days Pack) as the practical routine support. The creative should make the parent feel clearer, not more judged.",
+      "execution_notes": [
+        "Use simple parent language, not pseudo-clinical jargon.",
+        "Make the product role visible early so the explainer does not float away from the brand.",
+        "Use discounting only as conversion support. It should not become the lead message.",
+        "Carousel is a stable teaching container here, and the current survival signal is about 81 live days."
+      ],
+      "campaign_rank": 1,
+      "priority_tier": "P1"
+    },
+    {
+      "category": "Men's wellness",
+      "brand": "Man Matters",
+      "product": "Stage 2 Hair Regrowth Kit",
+      "platform": "Instagram",
+      "market_read": "Neuherbs is setting the visible pace, but the larger issue is structural: the category is leaning too hard on 'protein / nutrition'. That makes many ads easy to understand quickly, but also easy to forget.",
+      "opportunity": "Man Matters should move into testimonial-backed diagnosis and make the problem feel diagnosable. That is more ownable for Stage 2 Hair Regrowth Kit than repeating generic male-wellness language.",
+      "next_move": "Ship one 20–30 second Instagram video for Stage 2 Hair Regrowth Kit built around a mechanism-first diagnosis theme. Open with an early hair-fall tension, explain the underlying trigger by frame two or three, show the kit clearly in routine use before the midpoint, and close with one believable action-led CTA. Then test two hook variants against the same proof body: one diagnosis-led and one testimonial-led.",
+      "why_now": "The category is narrowing into a few familiar wellness scripts, which makes diagnostic clarity more valuable right now.",
+      "gap_theme": "ugc testimonial",
+      "top_theme": "protein / nutrition",
+      "best_format": "video",
+      "best_days": 74.4,
+      "category_pattern": "The men's wellness field is drifting toward familiar supplement language. 'protein / nutrition' now carries ~22% share of visible theme volume, which means too much of the market is trying to sound nutritionally credible rather than diagnostically useful.",
+      "why_it_happens": "Neuherbs is currently setting the pace with War Score 69, and that kind of visible leadership often trains the category to repeat the safest script. The result is a lot of communication about improvement, but much less about diagnosis.",
+      "strategic_implication": "For Man Matters, the advantage is not louder wellness language. It is diagnosis credibility. Hair-loss buyers are not looking for inspiration first; they are looking for a believable reason to trust the interpretation of the problem.",
+      "creative_direction": "Build a video for Instagram that behaves like a diagnosis moment rather than a transformation pitch. Open with a precise hair-fall tension, explain the mechanism cleanly, and introduce Stage 2 Hair Regrowth Kit as the routine that follows once the cause is understood.",
+      "execution_notes": [
+        "Keep the first frame specific enough to sound observed, not generic.",
+        "Put mechanism before motivation.",
+        "Use authority or testimonial proof as support, not as the whole narrative.",
+        "Use proof by frame two and keep the product identifiable before the midpoint. Video is averaging about 74 live days here, so the format already has survival support."
+      ],
+      "campaign_rank": 2,
+      "priority_tier": "P1"
+    },
+    {
+      "category": "Women's wellness",
+      "brand": "Be Bodywise",
+      "product": "PCOS Balance Capsule",
+      "platform": "Instagram",
+      "market_read": "The category is not short on wellness language; it is short on clarity. 'hormonal health' is being used as a catch-all explanation, which flattens distinct symptom stories into familiar shorthand.",
+      "opportunity": "Be Bodywise can win by using authority and symptom-map clarity to help the buyer understand why the symptoms belong together. For PCOS Balance Capsule, explanation is more valuable than aesthetic polish.",
+      "next_move": "Ship one proof-led Instagram static image for PCOS Balance Capsule built around a symptom-map authority theme. The hero visual should connect irregular cycles, bloating, acne, and hair fall into one internal pattern, then introduce the capsule as daily support with one authority cue and one clean product frame. Build one simpler derivative from the same logic that reduces the story to a single visual map plus one headline for faster testing.",
+      "why_now": "As 'natural / ayurvedic' gains more presence, the category risks sounding even more harmonised. This is exactly when disciplined explanation becomes more valuable than generic wellness tone.",
+      "gap_theme": "doctor authority",
+      "top_theme": "hormonal health",
+      "best_format": "static image",
+      "best_days": 1024.5,
+      "category_pattern": "Women's wellness ads are increasingly compressing multiple symptoms into the shorthand of 'hormonal health'. The phrase is familiar enough to travel quickly, but not specific enough to do much interpretive work.",
+      "why_it_happens": "Power Gummies is leading the visible field, and categories under visible leadership often optimise toward recognisable language. That helps volume, but it also pushes complex symptom stories into the same polished summary.",
+      "strategic_implication": "For Be Bodywise, the win is not to repeat hormonal language more loudly. It is to help the buyer understand why the symptom cluster belongs together. The brand that organises complexity earns authority.",
+      "creative_direction": "Build a proof-led static image for Instagram that maps symptoms into one internal pattern before introducing PCOS Balance Capsule. The creative should feel like it is simplifying a confusing story, not decorating it.",
+      "execution_notes": [
+        "Connect symptoms visually before making a product claim.",
+        "Use one authority cue to anchor the interpretation.",
+        "Do not let natural / ayurvedic take over unless it strengthens the PCOS story.",
+        "Keep the asset clean and diagrammatic. Static Image is averaging roughly 1,000+ live days in this segment, so it has unusually strong staying power when the message is legible."
+      ],
+      "campaign_rank": 3,
+      "priority_tier": "P2"
+    }
   ],
   "gap_detection": [],
+  "gap_records": [],
   "category_roasts": {
-    "Baby care": "Warm, safe, trustworthy — and often visually interchangeable. 'other / unclassified' is doing more of the work than it should.",
-    "Men's wellness": "Video heavy, proof hungry, and still over-indexing on 'other / unclassified'. Half clinic, half insecurity, not enough originality.",
-    "Women's wellness": "Polished and credible, but 'other / unclassified' is showing up so often the category is starting to sound harmonised by committee."
+    "Baby care": "Warm and trustworthy, but easy to blur together. 'other / unclassified' is doing too much category work, which leaves Little Joys room to differentiate through explanation.",
+    "Men's wellness": "Video heavy and still too reliant on 'other / unclassified'. Man Matters does not need to sound louder than the category; it needs to sound more exact.",
+    "Women's wellness": "Smooth on the surface, but too many ads are hiding behind 'other / unclassified'. Be Bodywise will win with explanation depth, not another polished generality."
   },
   "monday_actions": [
     {
       "priority": "P1",
-      "title": "Stop playing discount karaoke",
-      "copy": "Too much of the market is flirting with coupons. Win with story and proof, not another sale sticker."
+      "title": "Little Joys: make the parent smarter before asking for trust",
+      "copy": "Build one explainer-first asset for Multivitamin Gummies 2+ (30 Days Pack) on Facebook. Test a picky-eating opener against a routine-gap opener, while keeping the product proof and CTA stable.",
+      "campaign_rank": 1
+    },
+    {
+      "priority": "P1",
+      "title": "Man Matters: turn the next asset into a diagnosis moment",
+      "copy": "Use Stage 2 Hair Regrowth Kit on Instagram to test one mechanism-first opener and one testimonial-first opener. Keep the proof body unchanged so the team learns whether diagnosis or relatability wins attention first.",
+      "campaign_rank": 2
     },
     {
       "priority": "P2",
-      "title": "Reverse-engineer Power Gummies",
-      "copy": "It leads on War Score today. Steal the pattern, not the headline."
+      "title": "Be Bodywise: organise the symptom story before selling the product",
+      "copy": "Brief one authority-led asset for PCOS Balance Capsule on Instagram that visually connects the symptom cluster before introducing the solution. The creative should remove confusion, not add more wellness language.",
+      "campaign_rank": 3
+    },
+    {
+      "priority": "P2",
+      "title": "Reverse-engineer BabyOrgano",
+      "copy": "Pull the top 5 longest-running ads from BabyOrgano and map hook type, proof device, and pacing. Brief the team on what to counter, not what to imitate."
+    },
+    {
+      "priority": "P2",
+      "title": "Delete repeated strategy language before publishing",
+      "copy": "If a recommendation sentence can be copied from one category tab to another with only the brand name changed, rewrite it. A brief loses authority the moment it sounds mass-produced."
+    }
+  ],
+  "creative_briefs": [
+    {
+      "priority": "P1",
+      "segment": "Baby care",
+      "brand": "Little Joys",
+      "product": "Multivitamin Gummies 2+ (30 Days Pack)",
+      "platform": "Facebook",
+      "route_name": "Education before reassurance",
+      "title": "[Little Joys] Education before reassurance — Carousel on Facebook",
+      "hook": "Baby-care creative is leaning hard on reassurance. 'parenting pain point' now carries ~41% share of visible theme volume, which means the category is getting very good at recognising the parent's stress and less good at helping them understand what to do next.",
+      "brief": "Create a carousel asset for Little Joys focused on Multivitamin Gummies 2+ (30 Days Pack). Start from a real parent tension like picky eating or day-to-day nutrition gaps, explain it in a way that feels calm and useful, and make the product's role legible by the second or third card. The point is to add interpretation value before the CTA asks for action. Carousel currently shows about 81 days of average survival in this segment, so the format has enough staying power to reward message discipline.",
+      "why_this_now": "As 'discount / offer' builds further pressure, the category has even less narrative room left. That is exactly when a calmer, more legible brand voice becomes more useful.",
+      "proof_stack": [
+        "Translate the parent problem into a plain-language nutrition explanation first.",
+        "Show the product role early without turning the ad into a hard sell.",
+        "Use reassurance as support for the explanation, not as the whole message."
+      ],
+      "opening_line": "Not every picky-eating problem needs more pressure at mealtime. Sometimes the parent simply needs a clearer daily nutrition routine.",
+      "cta": "Ship one controlled hero asset on Facebook, then cut two derivative variants that change the opening lens but keep the core proof structure stable.",
+      "do_not": "Do not lead with panic, guilt, or pseudo-medical language when the brand should sound calm and practical.",
+      "creative_map": [
+        {
+          "theme": "parenting pain point",
+          "saturation": "High",
+          "action": "Do not lead here unless the proof or interpretation is materially sharper."
+        },
+        {
+          "theme": "discount / offer",
+          "saturation": "Medium",
+          "action": "Use only as conversion support, not as the whole strategic spine."
+        },
+        {
+          "theme": "education-first routine",
+          "saturation": "Low",
+          "action": "Best lane to build distinctiveness next."
+        }
+      ],
+      "category_pattern": "Baby-care creative is leaning hard on reassurance. 'parenting pain point' now carries ~41% share of visible theme volume, which means the category is getting very good at recognising the parent's stress and less good at helping them understand what to do next.",
+      "why_it_happens": "BabyOrgano is visible enough to shape category behaviour, and reassurance is the easiest script to scale across baby-care problems. That creates emotional readability, but it also makes a lot of ads blur together.",
+      "strategic_implication": "For Little Joys, the value-adding role is not to comfort harder. It is to explain better. A calm educational voice can earn trust precisely because the category is so full of emotional shorthand.",
+      "creative_direction": "Build an educational carousel for Facebook that reframes picky eating or everyday nutrition gaps in plain language, then position Multivitamin Gummies 2+ (30 Days Pack) as the practical routine support. The creative should make the parent feel clearer, not more judged.",
+      "execution_notes": [
+        "Use simple parent language, not pseudo-clinical jargon.",
+        "Make the product role visible early so the explainer does not float away from the brand.",
+        "Use discounting only as conversion support. It should not become the lead message.",
+        "Carousel is a stable teaching container here, and the current survival signal is about 81 live days."
+      ],
+      "campaign_rank": 1,
+      "priority_tier": "P1",
+      "next_move": "Ship one 5-card Facebook carousel for Multivitamin Gummies 2+ (30 Days Pack) built around the theme 'education before reassurance'. Card 1 should break the mealtime-pressure myth, card 2 should explain the everyday nutrition gap in parent language, card 3 should show how the product fits the daily routine, card 4 should add one proof cue, and card 5 should close with a calm CTA. Then cut two variants from the same body: one myth-breaker opener and one routine-proof opener."
+    },
+    {
+      "priority": "P1",
+      "segment": "Men's wellness",
+      "brand": "Man Matters",
+      "product": "Stage 2 Hair Regrowth Kit",
+      "platform": "Instagram",
+      "route_name": "Mechanism-first diagnosis",
+      "title": "[Man Matters] Mechanism-first diagnosis — Video on Instagram",
+      "hook": "The men's wellness field is drifting toward familiar supplement language. 'protein / nutrition' now carries ~22% share of visible theme volume, which means too much of the market is trying to sound nutritionally credible rather than diagnostically useful.",
+      "brief": "Create a video asset for Man Matters focused on Stage 2 Hair Regrowth Kit. Start from the category diagnosis, make the hair-fall problem feel observable and explainable, and make the product's role legible before the midpoint. The point is to add interpretation value before the CTA asks for action. Video currently shows about 74 days of average survival in this segment, so the format has enough staying power to reward message discipline.",
+      "why_this_now": "The category is narrowing into a few familiar wellness scripts, which makes diagnostic clarity more valuable right now.",
+      "proof_stack": [
+        "Show the cause or mechanism early, before lifestyle framing takes over.",
+        "Use one believable consumer observation, not a miracle-story arc.",
+        "Make the product routine visible by the midpoint of the asset."
+      ],
+      "opening_line": "Hair fall rarely begins when you notice it. The underlying trigger has usually been building for months.",
+      "cta": "Ship one controlled hero asset on Instagram, then cut two derivative variants that change the opening lens but keep the core proof structure stable.",
+      "do_not": "Do not borrow broad male-fitness language if the product is solving a hair-loss problem.",
+      "creative_map": [
+        {
+          "theme": "protein / nutrition",
+          "saturation": "High",
+          "action": "Do not lead here unless the proof or interpretation is materially sharper."
+        },
+        {
+          "theme": "doctor authority",
+          "saturation": "Medium",
+          "action": "Use as support for the diagnosis, not as the entire story."
+        },
+        {
+          "theme": "ugc testimonial",
+          "saturation": "Low",
+          "action": "Best lane to build distinctiveness next."
+        }
+      ],
+      "category_pattern": "The men's wellness field is drifting toward familiar supplement language. 'protein / nutrition' now carries ~22% share of visible theme volume, which means too much of the market is trying to sound nutritionally credible rather than diagnostically useful.",
+      "why_it_happens": "Neuherbs is currently setting the pace with War Score 69, and that kind of visible leadership often trains the category to repeat the safest script. The result is a lot of communication about improvement, but much less about diagnosis.",
+      "strategic_implication": "For Man Matters, the advantage is not louder wellness language. It is diagnosis credibility. Hair-loss buyers are not looking for inspiration first; they are looking for a believable reason to trust the interpretation of the problem.",
+      "creative_direction": "Build a video for Instagram that behaves like a diagnosis moment rather than a transformation pitch. Open with a precise hair-fall tension, explain the mechanism cleanly, and introduce Stage 2 Hair Regrowth Kit as the routine that follows once the cause is understood.",
+      "execution_notes": [
+        "Keep the first frame specific enough to sound observed, not generic.",
+        "Put mechanism before motivation.",
+        "Use authority or testimonial proof as support, not as the whole narrative.",
+        "Use proof by frame two and keep the product identifiable before the midpoint. Video is averaging about 74 live days here, so the format already has survival support."
+      ],
+      "campaign_rank": 2,
+      "priority_tier": "P1",
+      "next_move": "Ship one 20–30 second Instagram video for Stage 2 Hair Regrowth Kit built around a mechanism-first diagnosis theme. Open with an early hair-fall tension, explain the underlying trigger by frame two or three, show the kit clearly in routine use before the midpoint, and close with one believable action-led CTA. Then test two hook variants against the same proof body: one diagnosis-led and one testimonial-led."
+    },
+    {
+      "priority": "P2",
+      "segment": "Women's wellness",
+      "brand": "Be Bodywise",
+      "product": "PCOS Balance Capsule",
+      "platform": "Instagram",
+      "route_name": "Symptom-map authority",
+      "title": "[Be Bodywise] Symptom-map authority — Static Image on Instagram",
+      "hook": "Women's wellness ads are increasingly compressing multiple symptoms into the shorthand of 'hormonal health'. The phrase is familiar enough to travel quickly, but not specific enough to do much interpretive work.",
+      "brief": "Create a static image asset for Be Bodywise focused on PCOS Balance Capsule. Start from the category diagnosis, simplify the symptom cluster in a way the buyer can immediately understand, and make the product's job legible without over-decorating the message. The point is to add interpretation value before the CTA asks for action. Static image currently shows about 1,000+ days of average survival in this segment, so the format has enough staying power to reward message discipline.",
+      "why_this_now": "As 'natural / ayurvedic' gains more presence, the category risks sounding even more harmonised. This is exactly when disciplined explanation becomes more valuable than generic wellness tone.",
+      "proof_stack": [
+        "Map the symptom cluster before introducing the product.",
+        "Use one authority cue or formulation logic frame to anchor credibility.",
+        "Keep the claim hierarchy tied to PCOS relevance, not beauty spillover."
+      ],
+      "opening_line": "Irregular cycles, bloating, acne, and hair fall often look separate on the surface. Buyers need help seeing the same internal pattern.",
+      "cta": "Ship one controlled hero asset on Instagram, then cut two derivative variants that change the opening lens but keep the core proof structure stable.",
+      "do_not": "Do not solve a hormonal brief with cosmetic shorthand or generic empowerment copy.",
+      "creative_map": [
+        {
+          "theme": "hormonal health",
+          "saturation": "High",
+          "action": "Do not lead here unless the proof or interpretation is materially sharper."
+        },
+        {
+          "theme": "natural / ayurvedic",
+          "saturation": "Medium",
+          "action": "Use only as a supporting angle, not as the whole strategic spine."
+        },
+        {
+          "theme": "doctor authority",
+          "saturation": "Low",
+          "action": "Best lane to build distinctiveness next."
+        }
+      ],
+      "category_pattern": "Women's wellness ads are increasingly compressing multiple symptoms into the shorthand of 'hormonal health'. The phrase is familiar enough to travel quickly, but not specific enough to do much interpretive work.",
+      "why_it_happens": "Power Gummies is leading the visible field, and categories under visible leadership often optimise toward recognisable language. That helps volume, but it also pushes complex symptom stories into the same polished summary.",
+      "strategic_implication": "For Be Bodywise, the win is not to repeat hormonal language more loudly. It is to help the buyer understand why the symptom cluster belongs together. The brand that organises complexity earns authority.",
+      "creative_direction": "Build a proof-led static image for Instagram that maps symptoms into one internal pattern before introducing PCOS Balance Capsule. The creative should feel like it is simplifying a confusing story, not decorating it.",
+      "execution_notes": [
+        "Connect symptoms visually before making a product claim.",
+        "Use one authority cue to anchor the interpretation.",
+        "Do not let natural / ayurvedic take over unless it strengthens the PCOS story.",
+        "Keep the asset clean and diagrammatic. Static Image is averaging roughly 1,000+ live days in this segment, so it has unusually strong staying power when the message is legible."
+      ],
+      "campaign_rank": 3,
+      "priority_tier": "P2",
+      "next_move": "Ship one proof-led Instagram static image for PCOS Balance Capsule built around a symptom-map authority theme. The hero visual should connect irregular cycles, bloating, acne, and hair fall into one internal pattern, then introduce the capsule as daily support with one authority cue and one clean product frame. Build one simpler derivative from the same logic that reduces the story to a single visual map plus one headline for faster testing."
     }
   ],
   "brand_scores": [
     {
-      "brand": "Power Gummies",
-      "activity": 11,
-      "diversity": 3,
-      "survival": 886.0,
-      "theme_diversity": 7,
-      "repetition": 42.857142857142854,
-      "opportunity": 57.142857142857146,
-      "war_score": 67.0
-    },
-    {
       "brand": "BabyOrgano",
       "activity": 30,
       "diversity": 3,
-      "survival": 12.1,
-      "theme_diversity": 8,
-      "repetition": 47.61904761904761,
-      "opportunity": 52.38095238095239,
-      "war_score": 66.9
+      "survival": 11.133333333333333,
+      "theme_diversity": 13,
+      "repetition": 25.71428571428571,
+      "opportunity": 74.28571428571429,
+      "war_score": 71.3
     },
     {
       "brand": "Neuherbs",
       "activity": 30,
       "diversity": 3,
-      "survival": 60.0,
-      "theme_diversity": 7,
-      "repetition": 63.888888888888886,
-      "opportunity": 36.111111111111114,
-      "war_score": 65.0
+      "survival": 62.53333333333333,
+      "theme_diversity": 10,
+      "repetition": 32.3943661971831,
+      "opportunity": 67.6056338028169,
+      "war_score": 68.6
     },
     {
       "brand": "HK Vitals",
       "activity": 30,
       "diversity": 2,
-      "survival": 99.93333333333334,
-      "theme_diversity": 10,
-      "repetition": 45.83333333333333,
-      "opportunity": 54.16666666666667,
-      "war_score": 63.0
+      "survival": 104.23333333333333,
+      "theme_diversity": 14,
+      "repetition": 24.0,
+      "opportunity": 76.0,
+      "war_score": 65.3
+    },
+    {
+      "brand": "Power Gummies",
+      "activity": 11,
+      "diversity": 3,
+      "survival": 891.0,
+      "theme_diversity": 7,
+      "repetition": 35.294117647058826,
+      "opportunity": 64.70588235294117,
+      "war_score": 64.6
     },
     {
       "brand": "Kapiva",
       "activity": 30,
       "diversity": 2,
-      "survival": 174.73333333333332,
-      "theme_diversity": 7,
-      "repetition": 27.27272727272727,
-      "opportunity": 72.72727272727273,
-      "war_score": 62.0
-    },
-    {
-      "brand": "Sebamed India",
-      "activity": 30,
-      "diversity": 3,
-      "survival": 17.966666666666665,
-      "theme_diversity": 5,
-      "repetition": 53.84615384615385,
-      "opportunity": 46.15384615384615,
-      "war_score": 61.5
-    },
-    {
-      "brand": "ForMen Health",
-      "activity": 30,
-      "diversity": 3,
-      "survival": 41.96666666666667,
-      "theme_diversity": 5,
-      "repetition": 62.857142857142854,
-      "opportunity": 37.142857142857146,
-      "war_score": 61.3
-    },
-    {
-      "brand": "Gynoveda",
-      "activity": 30,
-      "diversity": 2,
-      "survival": 108.06666666666666,
-      "theme_diversity": 6,
-      "repetition": 29.411764705882355,
-      "opportunity": 70.58823529411765,
-      "war_score": 58.2
-    },
-    {
-      "brand": "Softsens Baby",
-      "activity": 26,
-      "diversity": 3,
-      "survival": 13.884615384615385,
-      "theme_diversity": 3,
-      "repetition": 35.294117647058826,
-      "opportunity": 64.70588235294117,
-      "war_score": 54.9
-    },
-    {
-      "brand": "Nua",
-      "activity": 30,
-      "diversity": 2,
-      "survival": 32.3,
-      "theme_diversity": 6,
-      "repetition": 44.73684210526316,
-      "opportunity": 55.26315789473684,
-      "war_score": 54.5
-    },
-    {
-      "brand": "Pee Safe",
-      "activity": 30,
-      "diversity": 2,
-      "survival": 142.23333333333332,
-      "theme_diversity": 5,
-      "repetition": 64.70588235294117,
-      "opportunity": 35.294117647058826,
-      "war_score": 53.9
-    },
-    {
-      "brand": "Carbamide Forte",
-      "activity": 30,
-      "diversity": 2,
-      "survival": 18.866666666666667,
-      "theme_diversity": 7,
-      "repetition": 71.42857142857143,
-      "opportunity": 28.57142857142857,
-      "war_score": 53.1
-    },
-    {
-      "brand": "Chicco India",
-      "activity": 30,
-      "diversity": 3,
-      "survival": 10.9,
-      "theme_diversity": 2,
-      "repetition": 96.66666666666667,
-      "opportunity": 3.3333333333333286,
-      "war_score": 52.0
-    },
-    {
-      "brand": "Mamaearth Baby",
-      "activity": 30,
-      "diversity": 2,
-      "survival": 34.86666666666667,
-      "theme_diversity": 5,
-      "repetition": 60.0,
-      "opportunity": 40.0,
-      "war_score": 51.4
-    },
-    {
-      "brand": "Traya",
-      "activity": 30,
-      "diversity": 2,
-      "survival": 34.666666666666664,
-      "theme_diversity": 4,
-      "repetition": 72.22222222222221,
-      "opportunity": 27.777777777777786,
-      "war_score": 48.5
-    },
-    {
-      "brand": "Johnson's Baby India",
-      "activity": 30,
-      "diversity": 2,
-      "survival": 17.6,
-      "theme_diversity": 4,
-      "repetition": 73.17073170731707,
-      "opportunity": 26.829268292682926,
-      "war_score": 47.9
+      "survival": 176.66666666666666,
+      "theme_diversity": 10,
+      "repetition": 21.73913043478261,
+      "opportunity": 78.26086956521739,
+      "war_score": 62.9
     },
     {
       "brand": "Mother Sparsh",
       "activity": 30,
       "diversity": 2,
-      "survival": 67.63333333333334,
+      "survival": 44.7,
+      "theme_diversity": 10,
+      "repetition": 32.608695652173914,
+      "opportunity": 67.3913043478261,
+      "war_score": 58.1
+    },
+    {
+      "brand": "Pee Safe",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 143.36666666666667,
+      "theme_diversity": 8,
+      "repetition": 47.05882352941176,
+      "opportunity": 52.94117647058824,
+      "war_score": 57.2
+    },
+    {
+      "brand": "Softsens Baby",
+      "activity": 29,
+      "diversity": 2,
+      "survival": 9.931034482758621,
+      "theme_diversity": 11,
+      "repetition": 32.6530612244898,
+      "opportunity": 67.34693877551021,
+      "war_score": 57.0
+    },
+    {
+      "brand": "Gynoveda",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 135.66666666666666,
+      "theme_diversity": 6,
+      "repetition": 24.0,
+      "opportunity": 76.0,
+      "war_score": 56.9
+    },
+    {
+      "brand": "Carbamide Forte",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 20.833333333333332,
+      "theme_diversity": 10,
+      "repetition": 39.58333333333333,
+      "opportunity": 60.41666666666667,
+      "war_score": 56.7
+    },
+    {
+      "brand": "Nua",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 35.3,
+      "theme_diversity": 9,
+      "repetition": 34.78260869565217,
+      "opportunity": 65.21739130434783,
+      "war_score": 56.5
+    },
+    {
+      "brand": "Mamaearth Baby",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 220.9,
+      "theme_diversity": 5,
+      "repetition": 47.368421052631575,
+      "opportunity": 52.631578947368425,
+      "war_score": 55.9
+    },
+    {
+      "brand": "Chicco India",
+      "activity": 30,
+      "diversity": 3,
+      "survival": 15.666666666666666,
+      "theme_diversity": 1,
+      "repetition": 100.0,
+      "opportunity": 0.0,
+      "war_score": 50.2
+    },
+    {
+      "brand": "Sebamed India",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 23.366666666666667,
+      "theme_diversity": 5,
+      "repetition": 57.89473684210527,
+      "opportunity": 42.10526315789473,
+      "war_score": 49.2
+    },
+    {
+      "brand": "Traya",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 39.9,
+      "theme_diversity": 4,
+      "repetition": 57.49999999999999,
+      "opportunity": 42.50000000000001,
+      "war_score": 48.6
+    },
+    {
+      "brand": "ForMen Health",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 38.6,
+      "theme_diversity": 4,
+      "repetition": 66.66666666666666,
+      "opportunity": 33.33333333333334,
+      "war_score": 47.6
+    },
+    {
+      "brand": "Johnson's Baby India",
+      "activity": 30,
+      "diversity": 2,
+      "survival": 15.933333333333334,
       "theme_diversity": 3,
-      "repetition": 80.64516129032258,
-      "opportunity": 19.354838709677423,
-      "war_score": 46.9
+      "repetition": 63.829787234042556,
+      "opportunity": 36.170212765957444,
+      "war_score": 46.1
     },
     {
       "brand": "Himalaya BabyCare",
       "activity": 30,
       "diversity": 2,
-      "survival": 15.366666666666667,
-      "theme_diversity": 2,
-      "repetition": 76.66666666666667,
-      "opportunity": 23.33333333333333,
-      "war_score": 44.1
+      "survival": 18.433333333333334,
+      "theme_diversity": 3,
+      "repetition": 78.125,
+      "opportunity": 21.875,
+      "war_score": 44.7
     },
     {
       "brand": "Slurrp Farm",
       "activity": 30,
       "diversity": 2,
-      "survival": 101.3,
-      "theme_diversity": 1,
-      "repetition": 100.0,
-      "opportunity": 0.0,
-      "war_score": 42.6
+      "survival": 103.7,
+      "theme_diversity": 2,
+      "repetition": 93.33333333333333,
+      "opportunity": 6.666666666666671,
+      "war_score": 44.5
     },
     {
       "brand": "OZiva",
       "activity": 30,
       "diversity": 1,
-      "survival": 77.46666666666667,
-      "theme_diversity": 4,
-      "repetition": 90.625,
-      "opportunity": 9.375,
-      "war_score": 37.8
+      "survival": 74.16666666666667,
+      "theme_diversity": 6,
+      "repetition": 73.52941176470588,
+      "opportunity": 26.470588235294116,
+      "war_score": 40.2
     },
     {
       "brand": "Pro360",
       "activity": 6,
       "diversity": 2,
-      "survival": 16.666666666666668,
+      "survival": 21.666666666666668,
       "theme_diversity": 1,
       "repetition": 100.0,
       "opportunity": 0.0,
-      "war_score": 10.2
+      "war_score": 10.3
     }
   ],
   "awards": [
     {
       "label": "Most Aggressive Advertiser",
-      "winner": "Power Gummies",
-      "why": "War Score 67.0"
+      "winner": "BabyOrgano",
+      "why": "War Score 71"
     },
     {
       "label": "Most Repetitive Messaging",
-      "winner": "Slurrp Farm",
-      "why": "100.0% concentration"
+      "winner": "Chicco India",
+      "why": "~100% concentration"
     },
     {
       "label": "Best Survival Rate",
       "winner": "Power Gummies",
-      "why": "886.0 average live days"
+      "why": "891.0 avg live days"
     }
   ]
 }

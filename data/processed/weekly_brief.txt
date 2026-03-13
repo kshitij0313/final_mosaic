@@ -1,16 +1,41 @@
 Competitor Ad War Room — Weekly Brief
 
-3 Creative Trends
-1. Carousel is carrying the category, accounting for 48.0% of known-format ads.
-2. In Baby care, video leads with 49.2% share.
-3. In Men's wellness, video leads with 44.9% share.
+Executive Read
+The market is active but increasingly compressed into familiar story shapes. Video is still the dominant container, 'parenting pain point' is becoming the easiest repeatable script, and BabyOrgano is currently converting consistency into visible control. For Mosaic, the edge is unlikely to come from matching the category louder. It will come from sharper interpretation, cleaner proof logic, and faster occupation of message territory that still feels meaningfully under-owned. The current Opportunity Meter therefore sits at 14.3.
 
-2 Winning Formats
-1. 43.4% of tracked ads have survived 30+ days; 25.0% have made it past 60 days.
-2. Among 60+ day holdouts, video is the keeper format — useful if you care about survival, not novelty theatre.
+What is changing in market behaviour
+1. Video is still the market's default container at 49.0% of known-format ads. That raises the value of script quality because format matching alone will not create separation.
+2. In Baby care, video carries 54.6% share of visible volume. That tells the team where the category feels comfortable, not necessarily where the next edge sits.
+3. In Men's wellness, video carries 42.9% share of visible volume. That tells the team where the category feels comfortable, not necessarily where the next edge sits.
 
-2 Strategic Insights
-1. Power Gummies is currently the category bully with a War Score of 67.0. Audit it before your next brief acts surprised.
-2. Slurrp Farm is leaning hardest on one message pillar, which is great for recall and dangerous for boredom.
+What is surviving long enough to matter
+1. 49.1% of tracked ads have survived 30+ days and 31.9% have survived 60+ days. That is a useful proxy for which creative systems teams still believe are worth funding.
+2. Among 60+ day holdouts, video shows up most often. It should be treated as the safest place to study structure, not automatically the best place to copy.
+3. The longest-funded message cluster is 'other / unclassified'. Media is continuing to support it, which usually means the story still does a job even if the execution is getting familiar.
 
-2 Opportunity Gaps
+Where the market is getting crowded
+1. 'parenting pain point' is large enough to shape buyer memory at 13.0% of theme mentions. The category often validates the stress before it explains the cause.
+2. 'discount / offer' is large enough to shape buyer memory at 9.2% of theme mentions. Price is being used as a substitute for persuasion more often than it should be.
+3. 'natural / ayurvedic' is large enough to shape buyer memory at 7.7% of theme mentions. Heritage helps, but heritage alone no longer creates preference.
+
+Category diagnosis
+- Men's wellness | Man Matters | DHT Blocker Kit
+  Pattern: The men's wellness field is drifting toward familiar supplement language. 'protein / nutrition' now carries 22.3% share of visible theme volume, which means too much of the market is trying to sound nutritionally credible rather than diagnostically useful.
+  Implication: For Man Matters, the advantage is not louder wellness language. It is diagnosis credibility. Hair-loss buyers are not looking for inspiration first; they are looking for a believable reason to trust the interpretation of the problem.
+  Direction: Build a video for Instagram that behaves like a diagnosis moment rather than a transformation pitch. Open with a precise hair-fall tension, explain the mechanism cleanly, and introduce DHT Blocker Kit as the routine that follows once the cause is understood.
+
+- Women's wellness | Be Bodywise | PCOS Balance Kit
+  Pattern: Women's wellness ads are increasingly compressing multiple symptoms into the shorthand of 'hormonal health'. The phrase is familiar enough to travel quickly, but not specific enough to do much interpretive work.
+  Implication: For Be Bodywise, the win is not to repeat hormonal language more loudly. It is to help the buyer understand why the symptom cluster belongs together. The brand that organises complexity earns authority.
+  Direction: Build a proof-led static image for Instagram that maps symptoms into one internal pattern before introducing PCOS Balance Kit. The creative should feel like it is simplifying a confusing story, not decorating it.
+
+- Baby care | Little Joys | Baby Probiotic Drops
+  Pattern: Baby-care creative is leaning hard on reassurance. 'parenting pain point' now carries 40.8% share of visible theme volume, which means the category is getting very good at recognising the parent's stress and less good at clarifying the cause behind it.
+  Implication: For Little Joys, the value-adding role is not to comfort harder. It is to explain better. A calm educational voice can earn trust precisely because the category is so full of emotional shorthand.
+  Direction: Build an educational carousel for Facebook that teaches the parent something useful before it reassures them. Use plain language to explain the problem, then position Baby Probiotic Drops as the practical next step within the routine.
+
+Actions for this week
+1. Man Matters: turn the next asset into a diagnosis moment — Use DHT Blocker Kit on Instagram to test one mechanism-first opener and one testimonial-first opener. Keep the proof body unchanged so the team learns whether diagnosis or relatability wins attention first.
+2. Be Bodywise: organise the symptom story before selling the product — Brief one authority-led asset for PCOS Balance Kit on Instagram that visually connects the symptom cluster before introducing the solution. The creative should remove confusion, not add more wellness language.
+3. Little Joys: make the parent smarter before asking for trust — Build one explainer-first asset for Baby Probiotic Drops on Facebook. If the parent learns something useful in frame one or two, the product will feel more credible by the time it appears.
+4. Reverse-engineer BabyOrgano — Pull the top 5 longest-running ads from BabyOrgano and map hook type, proof device, and pacing. Brief the team on what to counter, not what to imitate.
