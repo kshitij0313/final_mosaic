@@ -361,7 +361,7 @@ def apply_custom_css():
         }
         .block-container {
             max-width: 1480px;
-            padding-top: 0.35rem;
+            padding-top: 1.1rem;
             padding-bottom: 2.2rem;
         }
         .mosaic-banner {
@@ -379,7 +379,7 @@ def apply_custom_css():
             gap: 0;
         }
         .mosaic-copy {
-            padding: 26px 28px 24px 28px;
+            padding: 34px 28px 24px 28px;
         }
         .mosaic-kicker {
             font-size: .82rem;
